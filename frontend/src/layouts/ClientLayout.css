@@ -1,0 +1,140 @@
+.clientLayout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.clientHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 28px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.brandWrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brandIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: rgba(37, 99, 235, 0.12);
+  font-size: 1.2rem;
+}
+
+.brandName {
+  text-decoration: none;
+  color: #0f172a;
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.navLinks a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 600;
+  padding: 8px 10px;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.navLinks a:hover {
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.mobileMenuButton {
+  display: none;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.clientMain {
+  flex: 1;
+  padding: 24px;
+}
+
+.clientFooter {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 24px 28px;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.clientFooter h3,
+.clientFooter h4 {
+  margin: 0 0 8px;
+}
+
+.clientFooter p {
+  margin: 4px 0;
+  color: #cbd5e1;
+}
+
+@media (max-width: 900px) {
+  .clientHeader {
+    flex-wrap: wrap;
+  }
+
+  .mobileMenuButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navLinks {
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 10px;
+    gap: 8px;
+  }
+
+  .navLinks.open {
+    display: flex;
+  }
+
+  .clientFooter {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .clientMain {
+    padding: 16px;
+  }
+
+  .clientFooter {
+    grid-template-columns: 1fr;
+  }
+}
